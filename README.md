@@ -1,0 +1,25 @@
+
+# komstat
+
+<!-- badges: start -->
+<!-- badges: end -->
+
+The goal of komstat is to ...
+
+## Installation
+
+You can install the development version of komstat like so:
+
+``` r
+# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
+```
+
+## Example
+
+This is a basic example which shows you how to solve a common problem:
+
+``` r
+library(komstat)
+## basic example code
+```
+
